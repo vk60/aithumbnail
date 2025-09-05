@@ -1,5 +1,6 @@
  
 "use client";
+import Image from "next/image";
 import { useState } from "react";
 
 export default function Home() {
@@ -113,7 +114,7 @@ export default function Home() {
       {thumbnail && (
         <div className="mt-6">
           <h2 className="text-lg font-semibold">Generated Thumbnail:</h2>
-          <img src={thumbnail} alt="Generated Thumbnail" className="mt-2 rounded-lg shadow-md" />
+          <Image src={thumbnail} alt="Generated Thumbnail" className="mt-2 rounded-lg shadow-md" />
         </div>
       )}
     </div>
